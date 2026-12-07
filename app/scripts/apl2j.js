@@ -143,6 +143,7 @@
     stencil: "⌺",
     under: "⍢",
     rotate: "⊖",
+    amend: "⊙",
   };
 
   /**
